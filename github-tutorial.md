@@ -13,8 +13,8 @@ githib = website where we keep all our repo
 
 - clone -> bring a repo hosted somewhere (for instance on github) into a folder on your local machine
 - add -> track your files and changes in git
-commit -> save your files in git
-push -> upload git to a remote repo (like github)
-pull -> download changes from remote repo to local machine
+- commit -> save your files in git
+- push -> upload git to a remote repo (like github)
+- pull -> download changes from remote repo to local machine
 
  

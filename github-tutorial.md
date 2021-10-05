@@ -17,4 +17,14 @@ githib = website where we keep all our repo
 - push -> upload git to a remote repo (like github)
 - pull -> download changes from remote repo to local machine
 
+# github repo
+
+repo = project that contains all my files 
+
+To create new repo:
+
+
+
+
  
+

@@ -1,6 +1,6 @@
 # Method 1: Upload images to repo
 
-Create a location to keep the images 
+- Create a location to keep the images 
 
 - in the repo, create a new file called: 
 github-tutorial/wiki_images/README.md 

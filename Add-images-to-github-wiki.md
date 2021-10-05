@@ -1,4 +1,4 @@
-# Technique 1
+# Method 1: Upload images to repo
 
 Create a location to keep the images 
 
@@ -13,7 +13,7 @@ drag files into the folder github-tutorial/wiki_images
 
 Then we can add the url of the images
 
-# Technique 2: Using github issues
+# Method 2: Using github issues
 
 This is convenient to save images of screenshot
 

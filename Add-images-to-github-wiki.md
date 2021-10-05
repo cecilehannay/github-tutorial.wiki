@@ -1,0 +1,1 @@
+- Create a location to keep the images 

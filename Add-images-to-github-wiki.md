@@ -15,7 +15,9 @@ Then we can add the url of the images
 
 # Technique 2
 
-Use github issues
+Use github issues. This is convenient to save images of screenshot
+
+- Click on "issues"
 
 
 # Youtube video tutorial 

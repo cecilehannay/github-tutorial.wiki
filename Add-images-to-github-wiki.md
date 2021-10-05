@@ -2,10 +2,10 @@
 
 - Create a location to keep the images 
 
-in the repo, create a new file called: 
+    - in the repo, create a new file called: 
 github-tutorial/wiki_images/README.md 
 
-add the text: 'This folder contains images for the wiki' and commit new file
+    - add the text: 'This folder contains images for the wiki' and commit new file
 
 ![](https://github.com/cecilehannay/github-tutorial/blob/master/wiki_images/add-wiki-images-folder.png)
 

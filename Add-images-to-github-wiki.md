@@ -1,3 +1,5 @@
+# Technique 1
+
 Create a location to keep the images 
 
 - in the repo, create a new file called: 
@@ -9,8 +11,13 @@ add the text: 'This folder contains images for the wiki' and commit new file
 
 drag files into the folder github-tutorial/wiki_images
 
+Then we can add the url of the images
+
+# Technique 2
+
+Use github issues
 
 
+# Youtube video tutorial 
 https://www.youtube.com/watch?v=NegksI-X3Nk
 
-Then we can add the url of the images

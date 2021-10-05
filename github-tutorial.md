@@ -23,6 +23,9 @@ repo = project that contains all my files
 
 To create new repo:
 
+![Screen Shot 2021-10-05 at 4 12 29 PM](https://user-images.githubusercontent.com/9723220/136109885-617a13f0-facc-4210-963e-2d09b3337c35.png)
+
+
 
 
 

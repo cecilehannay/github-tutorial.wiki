@@ -94,7 +94,27 @@ Now the changes is on the local repo
 
 To push on the remote repo (github)
 
-> git push
+Check what the origin is: 
+
+> git remote -v 
+
+returns
+> origin  git@github.com:cecilehannay/github-tutorial.git (fetch)
+>
+>origin  git@github.com:cecilehannay/github-tutorial.git (push)
+
+> git push origin master
+
+TO avoid to add each time "origin master"
+
+Enter the first time 
+
+> git push -u origin master  
+
+and after 
+
+> git push 
+
 
 ### Define ssh keys if needed
 

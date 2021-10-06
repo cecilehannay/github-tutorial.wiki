@@ -115,6 +115,9 @@ and after
 
 > git push 
 
+# Summary: 
+
+![](![Screen Shot 2021-10-06 at 4 57 52 PM](https://user-images.githubusercontent.com/9723220/136294891-d4ac8506-2238-49f8-b4c7-c55056d7c99d.png))
 
 ### Define ssh keys if needed
 

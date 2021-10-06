@@ -61,9 +61,9 @@ push an existing repository from the command line
 >
 > git push -u origin main
 
-* Local repo *
+# Local repo
 
-To clone locally:
+### To clone locally:
 
 > git clone git@github.com:cecilehannay/github-tutorial.git
 
@@ -71,7 +71,7 @@ cd github-tutorial
 
 The directory github-tutorial contains a file .git that contains all the changes recorded in the history of the repo. 
 
-* Modify a file locally *
+### Modify a file locally 
 
 Edit README.md
 
@@ -83,19 +83,19 @@ or files that haven't been saved in the repo)
 
 > Untracked files: 
 
-* stage the file *
+### stage the file *
 
 > git add .
 
 stage the files with git and they are ready to be committed.
 
-* commit *
+### commit
 
 > git commit -m "Modified the README.md on local repo" -m "Description of the change "
  
 Now the changes is on the local repo
 
-* push the changes on the remote repo (github)
+### push the changes on the remote repo (github)
 
 Check what the origin is: 
 

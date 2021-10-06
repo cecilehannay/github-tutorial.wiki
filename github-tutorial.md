@@ -1,3 +1,7 @@
+Youtube Video:
+
+[https://www.youtube.com/watch?v=RGOj5yH7evk](https://www.youtube.com/watch?v=RGOj5yH7evk)
+
 # Some terminology
 
 git / version control = way to track code changes

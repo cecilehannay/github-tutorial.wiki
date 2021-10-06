@@ -29,6 +29,10 @@ Select: README, LICENSE, and .gitignore
 
 (It is recommended that every repository include a README, LICENSE, and .gitignore)
 
+## README.md 
+
+This is a file that describe what the project is about.
+
 You can create the README.md file directly on github or you can create it locally. 
 
 create a new repository on the command line

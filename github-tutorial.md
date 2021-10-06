@@ -33,7 +33,7 @@ Select: README, LICENSE, and .gitignore
 
 (It is recommended that every repository include a README, LICENSE, and .gitignore)
 
-## README.md 
+### About README.md 
 
 This is a file that describe what the project is about.
 

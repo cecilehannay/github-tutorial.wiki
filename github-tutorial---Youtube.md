@@ -93,10 +93,18 @@ stage the files with git and they are ready to be committed.
 Now the changes is on the local repo
 
 To push on the remote repo (github)
+
 > git push
 
 ### Define ssh keys if needed
 
- 
+Generate a key locally
+
+> ssh-keygen -t rsa -b 4096 -C "hannay@ucar.edu"
+
++> this generates 2 keys private and public
+
+
+
 
 

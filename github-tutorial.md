@@ -26,16 +26,10 @@ To create new repo:
 ![Screen Shot 2021-10-05 at 4 12 29 PM](https://user-images.githubusercontent.com/9723220/136109885-617a13f0-facc-4210-963e-2d09b3337c35.png)
 
 Select: README, LICENSE, and .gitignore
+(It is recommended that every repository include a README, LICENSE, and .gitignore)
 
-If don't select README.md and it will give instructions 
 
-Quick setup — if you’ve done this kind of thing before
-or	
-https://github.com/cecilehannay/demo-repo2.git
-Get started by creating a new file or uploading an existing file. 
-We recommend every repository include a README, LICENSE, and .gitignore.
-
-…or create a new repository on the command line
+> create a new repository on the command line
 echo "# demo-repo2" >> README.md
 git init
 git add README.md

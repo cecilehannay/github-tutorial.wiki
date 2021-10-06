@@ -61,10 +61,42 @@ push an existing repository from the command line
 >
 > git push -u origin main
 
+## Local repo
+
+To clone locally:
+
+git clone git@github.com:cecilehannay/github-tutorial.git
+
+cd github-tutorial
+
+The directory github-tutorial contains a file .git that contains all the changes recorded in the history of the repo. 
+
+### Modify a file locally
+
+Edit README.md
+
+git status
+shows the files that haven't been saved yet in the local repo (it can be files that have been modified 
+
+> modified:   
+or files that haven't been saved in the repo) 
+
+> Untracked files: 
 
 
+> git add .
 
+stage the files with git and they are ready to be committed.
 
+> git commit -m "Modified the README.md on local repo" -m "Description of the change "
+ 
+Now the changes is on the local repo
+
+To push on the remote repo (github)
+> git push
+
+### Define ssh keys if needed
 
  
+
 

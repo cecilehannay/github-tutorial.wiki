@@ -76,9 +76,11 @@ The directory github-tutorial contains a file .git that contains all the changes
 Edit README.md
 
 > git status
+
 shows the files that haven't been saved yet in the local repo (it can be files that have been modified 
 
 > modified:   
+
 or files that haven't been saved in the repo) 
 
 > Untracked files: 
@@ -104,7 +106,7 @@ Check what the origin is:
 returns
 > origin  git@github.com:cecilehannay/github-tutorial.git (fetch)
 >
->origin  git@github.com:cecilehannay/github-tutorial.git (push)
+> origin  git@github.com:cecilehannay/github-tutorial.git (push)
 
 > git push origin master
 

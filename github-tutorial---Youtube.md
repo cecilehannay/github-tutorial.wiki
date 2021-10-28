@@ -135,6 +135,9 @@ To make a directory a git
 We are on the main branch. This is the default branch on the repo.
 If only one branch, this will be the branch
  
+![](![Screen Shot 2021-10-28 at 2 22 38 PM](https://user-images.githubusercontent.com/9723220/139330066-9c9c8d13-62b8-4939-be69-6974791b52b6.png))
+
+
 
 ### Define ssh keys if needed
 

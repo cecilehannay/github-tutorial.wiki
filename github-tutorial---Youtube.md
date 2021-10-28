@@ -151,6 +151,11 @@ We want to have a feature branch to make our changes before bringing them back t
 Very useful, for instance, if we have a bug on the main branch. 
 We create another branch called the "hot fix branch" 
 ![](![Screen Shot 2021-10-28 at 2 30 34 PM](https://user-images.githubusercontent.com/9723220/139331221-42d20447-f77a-4a23-ad03-f728986db419.png))
+
+Let's do an example:
+
+
+
 ### Define ssh keys if needed
 
 Generate a key locally

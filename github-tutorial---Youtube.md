@@ -154,6 +154,16 @@ We create another branch called the "hot fix branch"
 
 Let's do an example:
 
+I am a repo called demo-repo on gitub. I clone it locally
+
+> git clone git@github.com:cecilehannay/demo-repo.git 
+
+If I type: 
+
+> git branch 
+
+I see I only have one branch
+
 
 
 ### Define ssh keys if needed

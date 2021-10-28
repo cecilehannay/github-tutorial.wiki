@@ -138,6 +138,16 @@ If only one branch, this will be the branch
 ![](![Screen Shot 2021-10-28 at 2 22 38 PM](https://user-images.githubusercontent.com/9723220/139330066-9c9c8d13-62b8-4939-be69-6974791b52b6.png))
 
 
+If we are have several branches, it starts looking like a tree:
+
+![Screen Shot 2021-10-28 at 2 26 21 PM](https://user-images.githubusercontent.com/9723220/139330513-690b0739-5e4e-4bec-a348-542d4712ecba.png)
+
+Let's say we want to create a new branch called "feature branch"
+At first the code will be exactly the same on the main branch and the feature branch.
+But as we make changes on the feature branch, 
+The other branch don't see each other. 
+
+
 
 ### Define ssh keys if needed
 

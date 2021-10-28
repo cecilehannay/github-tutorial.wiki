@@ -109,6 +109,8 @@ returns
 > origin  git@github.com:cecilehannay/github-tutorial.git (push)
 
 > git push origin master
+Origin = the location of our git repo
+Master = the branch we want to push to
 
 TO avoid to add each time "origin master"
 
@@ -120,9 +122,15 @@ and after
 
 > git push 
 
-# Summary: 
+# start a repo locally
+
+To make a directory a git 
+
+# Summary of workflow: 
 
 ![](![Screen Shot 2021-10-06 at 4 57 52 PM](https://user-images.githubusercontent.com/9723220/136294891-d4ac8506-2238-49f8-b4c7-c55056d7c99d.png))
+
+
 
 ### Define ssh keys if needed
 

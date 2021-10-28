@@ -146,9 +146,11 @@ Let's say we want to create a new branch called "feature branch"
 At first the code will be exactly the same on the main branch and the feature branch.
 But as we make changes on the feature branch, 
 The other branch don't see each other. 
+We want to have a feature branch to make our changes before bringing them back to the main branch. 
 
-
-
+Very useful, for instance, if we have a bug on the main branch. 
+We create another branch called the "hot fix branch" 
+![](![Screen Shot 2021-10-28 at 2 30 34 PM](https://user-images.githubusercontent.com/9723220/139331221-42d20447-f77a-4a23-ad03-f728986db419.png))
 ### Define ssh keys if needed
 
 Generate a key locally

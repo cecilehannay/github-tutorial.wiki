@@ -210,13 +210,41 @@ In our case we want to do a PR from the feature branch to the master branch
 
 Once the PR is merged, you generally delete your feature branch and switch to master branch. 
 
-> remote: Create a pull request for 'feature-readme-instructions' on GitHub by visiting:
-> remote:      https://github.com/cecilehannay/demo-repo/pull/new/feature-readme-instructions
-> remote: 
 
-To github.com:cecilehannay/demo-repo.git
- * [new branch]      feature-readme-instructions -> feature-readme-instructions
-Branch feature-readme-instructions set up to track remote branch feature-readme-instructions from origin.
+To merge PR go to github
+
+![Screen Shot 2021-11-03 at 5 18 42 PM](https://user-images.githubusercontent.com/9723220/140232033-98c26f0f-9dfe-4178-a9db-cca855d547e2.png)
+
+After doing the merge on github, go back to the branch 
+
+> git checkout main
+>
+> git branch 
+>
+> git pull origin main 
+
+Delete the branch
+
+> git branch -d feature-readme-instructions
+
+
+Often it is harder because there will be conflicts
+
+Say I have done changes on the same line of README.md in the main branch and quick-test branch
+
+Let's say I work on a branch called quick-test. I want to regularly merge the main branch with my quick-test branch to make sure I don't fall behind. 
+
+> git merge main
+
+But if I had conflict I will get the message
+
+> error: Merging is not possible because you have unmerged files.
+>
+> hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+>
+> hint: as appropriate to mark resolution and make a commit.
+>
+> fatal: Exiting because of an unresolved conflict.
 
 
 

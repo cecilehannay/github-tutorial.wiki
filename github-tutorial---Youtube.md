@@ -177,7 +177,52 @@ feature-readme-instructions **is the name of the branch
 
 > Switched to a new branch 'feature-readme-instructions'
 
-### Define ssh keys if needed
+
+
+### To switch between branch 
+
+Use git checkout to switch between branches main 
+
+> git checkout main
+
+> git checkout  feature-readme-instructions
+
+> git diff feature-readme-instructions main
+
+push on the branch 
+> git push 
+
+If you get the error:
+
+> You didn't specify any refspecs to push, and push.default is "nothing".
+
+Try to use (-u is the same as --set-upstream)  
+
+> git push --set-upstream origin feature-readme-instructions  
+
+> git push -u origin feature-readme-instructions 
+
+This gives a hint on how to create a pull request on github by giving the instructions 
+
+A pull request is a request to have your code pulled into another branch, 
+
+In our case we want to do a PR from the feature branch to the master branch 
+
+Once the PR is merged, you generally delete your feature branch and switch to master branch. 
+
+> remote: Create a pull request for 'feature-readme-instructions' on GitHub by visiting:
+> remote:      https://github.com/cecilehannay/demo-repo/pull/new/feature-readme-instructions
+> remote: 
+
+To github.com:cecilehannay/demo-repo.git
+ * [new branch]      feature-readme-instructions -> feature-readme-instructions
+Branch feature-readme-instructions set up to track remote branch feature-readme-instructions from origin.
+
+
+
+
+
+# Define ssh keys if needed
 
 Generate a key locally
 

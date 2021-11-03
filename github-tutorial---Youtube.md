@@ -246,7 +246,15 @@ But if I had conflict I will get the message
 >
 > fatal: Exiting because of an unresolved conflict.
 
+Edit the file which there is conflict to resolve the conflict markers.
 
+> git status
+>
+> git diff 
+>
+> git add README.md
+>
+> git commit -am "update my current branch with the main branch " 
 
 
 

@@ -163,16 +163,17 @@ If I type:
 > git branch 
 
 It will return
-> * main 
+>  * main 
 
 I show I only have one branch and the * shows that I am on that branch. 
 
 To create a new branch 
 
-> git checkout** -b **feature-readme-instructions
+> git checkout -b feature-readme-instructions
 
-where **feature-readme-instructions **is the name of the branch
-**-b** means I am creating a new brancj 
+where 
+feature-readme-instructions **is the name of the branch
+-b means I am creating a new brancj 
 
 > Switched to a new branch 'feature-readme-instructions'
 
